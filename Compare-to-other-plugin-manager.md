@@ -4,3 +4,4 @@
 * No confusing `PlugUpgrade` command, could be upgrade by `PlugUpdate`
 * No on-demand loading
 * No `branch/tag/commit` configuration , use `frozen` instead.
+* No retry, not implemented.
